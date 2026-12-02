@@ -1,0 +1,11 @@
+{
+    "version": "1.0.0",
+    "configurations": [
+        {
+            "type": "msedge",
+            "request": "launch",
+            "name": "Open index.html",
+            "file": "c:\\Users\\musta\\Desktop\\Yazılım\\LunarisWeb\\index.html"
+        }
+    ]
+}
